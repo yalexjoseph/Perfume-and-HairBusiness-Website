@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe Bloom | Perfume & Hair Business</title>
+  <meta
+    name="description"
+    content="Luxe Bloom offers premium perfumes and professional hair services for confident everyday beauty."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">Luxe Bloom</a>
+      <nav class="nav">
+        <a href="#products">Perfumes</a>
+        <a href="#services">Hair Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-small">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Perfume Boutique + Hair Studio</p>
+          <h1>Signature scent and beautiful hair in one place.</h1>
+          <p class="lead">
+            Discover luxury fragrances and expert hair care tailored to your style.
+            We help you look fresh, feel confident, and leave a lasting impression.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#products">Shop Perfumes</a>
+            <a class="btn btn-outline" href="#services">View Services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Today's Offer</h3>
+          <p>Buy any 2 perfumes and get 15% off your hair treatment booking.</p>
+          <span>Valid this week only.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <h2>Top Perfume Collections</h2>
+        <p class="section-lead">Crafted scents for every mood and occasion.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Rose Noir</h3>
+            <p>Floral, elegant, and soft with warm vanilla notes.</p>
+            <strong>$45</strong>
+          </article>
+          <article class="card">
+            <h3>Amber Gold</h3>
+            <p>Rich amber and spice for bold everyday confidence.</p>
+            <strong>$52</strong>
+          </article>
+          <article class="card">
+            <h3>Ocean Mist</h3>
+            <p>Crisp marine freshness with clean citrus finish.</p>
+            <strong>$40</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Professional Hair Services</h2>
+        <p class="section-lead">Salon-quality care from trained stylists.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Silk Press</h3>
+            <p>Smooth, silky finish with heat protection treatment.</p>
+            <strong>From $35</strong>
+          </article>
+          <article class="card">
+            <h3>Braids & Styling</h3>
+            <p>Protective styles tailored to your look and lifestyle.</p>
+            <strong>From $50</strong>
+          </article>
+          <article class="card">
+            <h3>Hair Treatment</h3>
+            <p>Hydration and repair for healthy, shiny hair growth.</p>
+            <strong>From $30</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2>About Luxe Bloom</h2>
+          <p>
+            We are a beauty brand focused on premium fragrance and healthy hair care.
+            Our mission is simple: deliver quality products and services that make every
+            client feel confident and cared for.
+          </p>
+        </div>
+        <ul class="about-points">
+          <li>Premium imported perfume oils</li>
+          <li>Certified and friendly stylists</li>
+          <li>Clean, welcoming studio environment</li>
+          <li>Custom recommendations for each client</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact & Booking</h2>
+        <p class="section-lead">Send your details and we will reach out quickly.</p>
+        <form id="contactForm" class="contact-form">
+          <label>
+            Full Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Service Needed
+            <select name="service" required>
+              <option value="">Select one</option>
+              <option>Perfume Order</option>
+              <option>Hair Appointment</option>
+              <option>Both</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send Request</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year"></span> Luxe Bloom. All rights reserved.</p>
+      <p>Instagram: @luxebloombeauty</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
